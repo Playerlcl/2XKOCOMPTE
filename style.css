@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column; /* Changed to column to accommodate header */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #0d0d0d; /* Darker background */
+    color: #e0e0e0;
+    overflow: hidden;
+    position: relative;
+}
+
+#background-video {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1;
+    background-size: cover;
+    filter: brightness(50%); /* Darken the video for better text readability */
+}
+
+/* Removed body::before */
+
+/* Removed .header and .header h1 styles */
+
+.container {
+    background-color: transparent; /* Removed background color */
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: none;
+    text-align: center;
+    z-index: 1;
+    border: none; /* Removed border */
+    margin-top: 0;
+    
+}
+
+h1 {
+    color: #CDF564;
+    font-size: 3.5em;
+    margin-bottom: 30px;
+    text-shadow: none;
+}
+
+#countdown {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Slightly more gap */
+    margin-bottom: 40px; /* More margin */
+}
+
+.countdown-item {
+    background-color: rgba(0, 0, 0, 0.7); /* Added a slight background to countdown items for readability */
+    padding: 25px 30px; /* Slightly larger padding */
+    border-radius: 10px; /* Slightly more rounded */
+    min-width: 100px; /* Slightly wider */
+    text-align: center;
+    box-shadow: none; /* Removed box-shadow */ /* Thicker border */
+    border: 2px solid #CDF564;
+}
+
+.countdown-item span {
+    font-size: 4em; /* Larger font */
+    font-weight: bold;
+    color: #CDF564;/*e countdown numbers are blue */
+    display: block;
+    margin-bottom: 8px; /* More margin */
+}
+
+.countdown-item .label {
+    font-size: 1.2em; /* Slightly larger label */
+    color: #c0c0c0; /* Lighter label color */
+}
+
+#release-message {
+    font-size: 2em; /* Larger font */
+    color: #CDF564; /* Changed color */
+    font-weight: bold;
+    margin-top: 30px; /* More margin */
+}
