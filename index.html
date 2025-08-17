@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2XKO Countdown</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <video autoplay muted loop playsinline id="background-video">
+        <!-- <source src="2530178618-624737462-0c11a133-cdb5-4cca-a511-3b8a064d1ccd.mp4" type="video/mp4"> -->
+        Your browser does not support the video tag.
+    </video>
+    <div class="container">
+        <h1>2XKO Release Countdown</h1>
+        <div id="countdown">
+            <div class="countdown-item">
+                <span id="days"></span>
+                <div class="label">Days</div>
+            </div>
+            <div class="countdown-item">
+                <span id="hours"></span>
+                <div class="label">Hours</div>
+            </div>
+            <div class="countdown-item">
+                <span id="minutes"></span>
+                <div class="label">Minutes</div>
+            </div>
+            <div class="countdown-item">
+                <span id="seconds"></span>
+                <div class="label">Seconds</div>
+            </div>
+        </div>
+        <p id="release-message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
